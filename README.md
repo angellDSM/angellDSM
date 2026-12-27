@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="angellDSM · Frontend / UI-UX / SEO" src="https://capsule-render.vercel.app/api?type=venom&amp;height=220&amp;color=0:0B2330,100:197B84&amp;text=angellDSM&amp;fontColor=E5FAF8&amp;fontSize=66&amp;desc=FRONTEND%20%2F%20UI%2FUX%20%2F%20SEO&amp;descSize=15&amp;descAlignY=69&amp;animation=fadeIn">
+  <img width="100%" alt="angellDSM · Frontend / UI-UX / SEO" src="https://capsule-render.vercel.app/api?type=waving&amp;section=header&amp;height=205&amp;color=0:09232E,55:115767,100:22868B&amp;text=angellDSM&amp;fontColor=F0FBFA&amp;fontSize=72&amp;fontAlign=50&amp;fontAlignY=39&amp;desc=FRONTEND%20%2F%20UI%2FUX%20%2F%20SEO&amp;descSize=16&amp;descAlign=50&amp;descAlignY=61">
 </p>
 
 <h2 align="center">Ángel Darío Segura</h2>
