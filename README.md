@@ -4,7 +4,7 @@
 
 <h2 align="center">Ángel Darío Segura</h2>
 <p align="center"><strong>Desarrollador frontend</strong> · Barranquilla, Colombia</p>
-<p align="center">Llevo diseños de Figma a producción con React, Next.js y TypeScript.<br>+2 años desarrollando interfaces web para los sectores inmobiliario y fintech.</p>
+<p align="center">Llevo diseños de Figma a producción con React, Next.js y TypeScript.<br>+2 años desarrollando interfaces web para los sectores inmobiliario y fintech.<br>También integro APIs REST y tengo conocimientos básicos de backend con Node.js.</p>
 
 <p align="center">
   <img alt="TypeScript, React, Next.js, Tailwind CSS, Figma y Git" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,figma,git&amp;theme=dark">
