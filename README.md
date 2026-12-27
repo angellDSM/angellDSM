@@ -9,25 +9,3 @@
 <p align="center">
   <img alt="TypeScript, React, Next.js, Tailwind CSS, Figma y Git" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,figma,git&amp;theme=dark">
 </p>
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><strong>Frontend</strong><br>Componentes reutilizables, diseño responsivo e integración de APIs REST.</td>
-    <td width="33%" valign="top"><strong>UI/UX</strong><br>De Figma a código, con sistemas de diseño y accesibilidad.</td>
-    <td width="33%" valign="top"><strong>SEO técnico</strong><br>Core Web Vitals, datos estructurados y optimización con Lighthouse.</td>
-  </tr>
-</table>
-
-### Experiencia
-
-- **Frontend freelance** · Desde julio de 2025. Desarrollo formularios, catálogos y portales para clientes de inmobiliaria y fintech.
-- **Makerstech.co** · Marzo de 2024 a junio de 2025. Implementé interfaces a partir de Figma y optimicé el rendimiento y el SEO de aplicaciones web.
-
-### Trabajo destacado
-
-**[Hábitat Asesorías Inmobiliarias](https://habitatsmr.com)** · Rediseñé el buscador y catálogo de inmuebles, las pantallas para propietarios y el portal de clientes. Trabajé con Next.js, React y SEO técnico.
-
-### Formación
-
-**Ingeniería de Sistemas**, en curso · **Tecnólogo en Desarrollo de Software**  
-Corporación Universitaria Politécnico Costa Atlántica
