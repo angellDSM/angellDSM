@@ -2,7 +2,7 @@
   <img width="100%" alt="angellDSM · Frontend / UI-UX / SEO" src="https://capsule-render.vercel.app/api?type=waving&amp;section=header&amp;height=205&amp;color=0:09232E,55:115767,100:22868B&amp;text=angellDSM&amp;fontColor=F0FBFA&amp;fontSize=72&amp;fontAlign=50&amp;fontAlignY=39&amp;desc=FRONTEND%20%2F%20UI%2FUX%20%2F%20SEO&amp;descSize=16&amp;descAlign=50&amp;descAlignY=61">
 </p>
 
-<h2 align="center">Ángel Darío Segura</h2>
+<h2 align="center">Angel Segura</h2>
 <p align="center"><strong>Desarrollador frontend</strong> · Barranquilla, Colombia</p>
 <p align="center">Llevo diseños de Figma a producción con React, Next.js y TypeScript.<br>+2 años desarrollando interfaces web para los sectores inmobiliario y fintech.<br>También integro APIs REST y tengo conocimientos básicos de backend con Node.js.</p>
 
