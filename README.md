@@ -3,7 +3,7 @@
 </p>
 
 <h2 align="center">Angel Segura</h2>
-<p align="center"><strong>Desarrollador frontend</strong> · Barranquilla, Colombia</p>
+<p align="center"><strong>Desarrollador frontend</strong></p>
 <p align="center">Llevo diseños de Figma a producción con React, Next.js y TypeScript.<br>+2 años desarrollando interfaces web para los sectores inmobiliario y fintech.<br>También integro APIs REST y tengo conocimientos básicos de backend con Node.js.</p>
 
 <p align="center">
